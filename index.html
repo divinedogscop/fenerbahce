@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fenerbahçe SK | 1907</title>
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@800&display=swap" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#menu">
+  <!-- ÜST MENÜ: mobilde hamburger olur (collapse) -->
+  <nav id="menu" class="navbar navbar-expand-xl navbar-dark lac sticky-top">
+    <div class="container">
+      <a class="navbar-brand fs-3" href="#giris"><img src="img/logo.png" alt="Fenerbahçe arması" width="44" height="44" class="me-2">Fenerbahçe</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#linkler" aria-label="Menüyü aç"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="linkler">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#giris">Ana sayfa</a></li>
+          <li class="nav-item"><a class="nav-link" href="#kadro">Kadro</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tarih">Tarih</a></li>
+          <li class="nav-item"><a class="nav-link" href="#stadyum">Stadyum</a></li>
+          <li class="nav-item"><a class="nav-link" href="#basarilar">Başarılar</a></li>
+          <li class="nav-item"><a class="nav-link" href="#taraftar">Taraftar</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sss">SSS</a></li>
+          <li class="nav-item"><a class="nav-link" href="#iletisim">İletişim</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- DUYURU: kapatılabilir alert -->
+  <div class="alert alert-warning alert-dismissible fade show rounded-0 mb-0 text-center">2026-27 sezonu kadrosu yayında.<button class="btn-close" data-bs-dismiss="alert" aria-label="Kapat"></button></div>
+  <!-- GİRİŞ (HERO) ALANI -->
+  <header id="giris" class="hero text-white py-5">
+    <div class="container py-lg-5">
+      <div class="row align-items-center g-4">
+        <div class="col-md-8">
+          <h1>Sarı<br>Lacivert<br>1907</h1>
+          <p class="fs-5 col-lg-9">Moda'daki bir zemin kattan Kadıköy tribünlerine uzanan hikâye.</p>
+          <a href="#kadro" class="btn btn-sari btn-lg me-2">Kadroyu gör</a><a href="#tarih" class="btn btn-outline-light btn-lg">Tarihi oku</a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <div class="cubuk"></div>
+  <main>
+    <!-- TANITIM: görsel ve metin, 2 sütun -->
+    <section class="container py-5 belir">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6"><img src="img/takim.png" class="img-fluid rounded w-100" alt="Sarı formalı futbolcular gol sevinci yaşıyor" loading="lazy"></div>
+        <div class="col-lg-6">
+          <h3>Bir renkten fazlası</h3>
+          <p>Sarı ve lacivert; geçmişten bugüne taşınan anıları, tribünlerin coşkusunu ve milyonlarca insanın ortak heyecanını temsil eder.</p>
+          <h3>Her sezon yeni bir hikâye</h3>
+          <p>Her sezon yeni hedefler, mücadeleler ve umutlar getirir. Sporcular, teknik ekip ve taraftarlar aynı hikâyenin parçasıdır.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- KADRO: filtre düğmeleri ve oyuncu kartları (grid) -->
+    <section id="kadro" class="container py-5">
+      <h2 class="display-4">2026-27 kadrosu</h2>
+      <p>Teknik direktör: İsmail Kartal</p>
+      <p class="col-lg-8">Kaleciler savunmanın son noktasıdır, defans dengeyi korur, orta saha savunma ile hücumu bağlar, forvetler gol için mücadele eder.</p>
+      <ul class="nav nav-pills mb-4">
+        <li class="nav-item"><button type="button" class="nav-link active" data-filtre="hepsi">Tümü</button></li>
+        <li class="nav-item"><button type="button" class="nav-link" data-filtre="K">Kaleci</button></li>
+        <li class="nav-item"><button type="button" class="nav-link" data-filtre="D">Defans</button></li>
+        <li class="nav-item"><button type="button" class="nav-link" data-filtre="O">Orta saha</button></li>
+        <li class="nav-item"><button type="button" class="nav-link" data-filtre="F">Forvet</button></li>
+      </ul>
+      <div class="row g-3">
+        <div class="col-6 col-md-4 col-lg-3" data-mevki="K">
+          <article class="card oyuncu h-100">
+            <img src="img/mertgunokdetail_2027.png" class="card-img-top" alt="Mert Günok, Fenerbahçe kaleci oyuncusu" loading="lazy">
+            <div class="card-body d-flex flex-column p-2 p-md-3">
+              <div class="no">34</div>
+              <h3 class="h4 card-title">Mert Günok</h3>
+              <p class="card-text small mb-2">Kaleci</p>
+              <button class="btn btn-sari btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#oyuncuModal" data-ad="Mert Günok" data-bilgi="Kaleci · Forma numarası 34" data-resim="img/mertgunokdetail_2027.png">Detay gör</button>
+            </div>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-mevki="K">
+          <article class="card oyuncu h-100">
+            <img src="img/edersondetail_2027.png" class="card-img-top" alt="Ederson, Fenerbahçe kaleci oyuncusu" loading="lazy">
+            <div class="card-body d-flex flex-column p-2 p-md-3">
+              <div class="no">31</div>
+              <h3 class="h4 card-title">Ederson</h3>
+              <p class="card-text small mb-2">Kaleci</p>
+              <button class="btn btn-sari btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#oyuncuModal" data-ad="Ederson" data-bilgi="Kaleci · Forma numarası 31" data-resim="img/edersondetail_2027.png">Detay gör</button>
+            </div>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-mevki="K">
+          <article class="card oyuncu h-100">
+            <img src="img/tarikcetindetail_2027.png" class="card-img-top" alt="Tarık Çetin, Fenerbahçe kaleci oyuncusu" loading="lazy">
+            <div class="card-body d-flex flex-column p-2 p-md-3">
+              <div class="no">13</div>
+              <h3 class="h4 card-title">Tarık Çetin</h3>
+              <p class="card-text small mb-2">Kaleci</p>
+              <button class="btn btn-sari btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#oyuncuModal" data-ad="Tarık Çetin" data-bilgi="Kaleci · Forma numarası 13" data-resim="img/tarikcetindetail_2027.png">Detay gör</button>
+            </div>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-mevki="D">
+          <article class="card oyuncu h-100">
+            <img src="img/milanskriniardetail_2027.png" class="card-img-top" alt="Milan Škriniar, Fenerbahçe defans oyuncusu" loading="lazy">
+            <div class="card-body d-flex flex-column p-2 p-md-3">
+              <div class="no">37</div>
+              <h3 class="h4 card-title">Milan Škriniar</h3>
+              <p class="card-text small mb-2">Defans</p>
+              <button class="btn btn-sari btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#oyuncuModal" data-ad="Milan Škriniar" data-bilgi="Defans · Forma numarası 37" data-resim="img/milanskriniardetail_2027.png">Detay gör</button>
+            </div>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-mevki="D">
+          <article class="card oyuncu h-100">
+            <img src="img/nathanakedetail_2027.png" class="card-img-top" alt="Nathan Aké, Fenerbahçe defans oyuncusu" loading="lazy">
+            <div class="card-body d-flex flex-column p-2 p-md-3">
+              <div class="no">15</div>
+              <h3 class="h4 card-title">Nathan Aké</h3>
+              <p class="card-text small mb-2">Defans <span class="badge text-bg-warning">Yeni</span></p>
+              <button class="btn btn-sari btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#oyuncuModal" data-ad="Nathan Aké" data-bilgi="Defans · Forma numarası 15" data-resim="img/nathanakedetail_2027.png">Detay gör</button>
+            </div>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-mevki="D">
+          <article class="card oyuncu h-100">
+            <img src="img/oppongdetail_2027.png" class="card-img-top" alt="Kojo Peprah Oppong, Fenerbahçe defans oyuncusu" loading="lazy">
+            <div class="card-body d-flex flex-column p-2 p-md-3">
+              <div class="no">21</div>
+              <h3 class="h4 card-title">Kojo Peprah Oppong</h3>
+              <p class="card-text small mb-2">Defans</p>
+              <button class="btn btn-sari btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#oyuncuModal" data-ad="Kojo Peprah Oppong" data-bilgi="Defans · Forma numarası 21" data-resim="img/oppongdetail_2027.png">Detay gör</button>
+            </div>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-mevki="D">
+          <article class="card oyuncu h-100">
+            <img src="img/yigitefedemirdetail_2027.png" class="card-img-top" alt="Yiğit Efe Demir, Fenerbahçe defans oyuncusu" loading="lazy">
+            <div class="card-body d-flex flex-column p-2 p-md-3">
+              <div class="no">14</div>
+              <h3 class="h4 card-title">Yiğit Efe Demir</h3>
+              <p class="card-text small mb-2">Defans</p>
+              <button class="btn btn-sari btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#oyuncuModal" data-ad="Yiğit Efe Demir" data-bilgi="Defans · Forma numarası 14" data-resim="img/yigitefedemirdetail_2027.png">Detay gör</button>
+            </div>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-mevki="D">
+          <article class="card oyuncu h-100">
+            <img src="img/archiebrowndetail_2027.png" class="card-img-top" alt="Archie Brown, Fenerbahçe defans oyuncusu" loading="lazy">
+            <div class="card-body d-flex flex-column p-2 p-md-3">
+              <div class="no">3</div>
+              <h3 class="h4 card-title">Archie Brown</h3>
+              <p class="card-text small mb-2">Defans</p>
+              <button class="btn btn-sari btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#oyuncuModal" data-ad="Archie Brown" data-bilgi="Defans · Forma numarası 3" data-resim="img/archiebrowndetail_2027.png">Detay gör</button>
+            </div>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-mevki="D">
+          <article class="card oyuncu h-100">
+            <img src="img/leventmercandetail_2027.png" class="card-img-top" alt="Levent Mercan, Fenerbahçe defans oyuncusu" loading="lazy">
+            <div class="card-body d-flex flex-column p-2 p-md-3">
+              <div class="no">22</div>
+              <h3 class="h4 card-title">Levent Mercan</h3>
+              <p class="card-text small mb-2">Defans</p>
+              <button class="btn btn-sari btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#oyuncuModal" data-ad="Levent Mercan" data-bilgi="Defans · Forma numarası 22" data-resim="img/leventmercandetail_2027.png">Detay gör</button>
+            </div>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-mevki="D">
+          <article class="card oyuncu h-100">
+            <img src="img/semedodetail_2027.png" class="card-img-top" alt="Nélson Semedo, Fenerbahçe defans oyuncusu" loading="lazy">
+            <div class="card-body d-flex flex-column p-2 p-md-3">
+              <div class="no">27</div>
+              <h3 class="h4 card-title">Nélson Semedo</h3>
+              <p class="card-text small mb-2">Defans</p>
+              <button class="btn btn-sari btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#oyuncuModal" data-ad="Nélson Semedo" data-bilgi="Defans · Forma numarası 27" data-resim="img/semedodetail_2027.png">Detay gör</button>
+            </div>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-mevki="D">
+          <article class="card oyuncu h-100">
+            <img src="img/mertmuldurdetail_2027.png" class="card-img-top" alt="Mert Müldür, Fenerbahçe defans oyuncusu" loading="lazy">
+            <div class="card-body d-flex flex-column p-2 p-md-3">
+              <div class="no">18</div>
+              <h3 class="h4 card-title">Mert Müldür</h3>
+              <p class="card-text small mb-2">Defans</p>
+              <button class="btn btn-sari btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#oyuncuModal" data-ad="Mert Müldür" data-bilgi="Defans · Forma numarası 18" data-resim="img/mertmuldurdetail_2027.png">Detay gör</button>
+            </div>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-mevki="D">
+          <article class="card oyuncu h-100">
+            <img src="img/mimovicdetail_1.png" class="card-img-top" alt="Ognjen Mimović, Fenerbahçe defans oyuncusu" loading="lazy">
+            <div class="card-body d-flex flex-column p-2 p-md-3">
+              <div class="no">77</div>
+              <h3 class="h4 card-title">Ognjen Mimović</h3>
+              <p class="card-text small mb-2">Defans</p>
+              <button class="btn btn-sari btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#oyuncuModal" data-ad="Ognjen Mimović" data-bilgi="Defans · Forma numarası 77" data-resim="img/mimovicdetail_1.png">Detay gör</button>
+            </div>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-mevki="O">
+          <article class="card oyuncu h-100">
+            <img src="img/ngolokantedetail_2027.png" class="card-img-top" alt="N'Golo Kanté, Fenerbahçe orta saha oyuncusu" loading="lazy">
+            <div class="card-body d-flex flex-column p-2 p-md-3">
+              <div class="no">91</div>
+              <h3 class="h4 card-title">N'Golo Kanté</h3>
+              <p class="card-text small mb-2">Orta saha</p>
+              <button class="btn btn-sari btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#oyuncuModal" data-ad="N'Golo Kanté" data-bilgi="Orta saha · Forma numarası 91" data-resim="img/ngolokantedetail_2027.png">Detay gör</button>
+            </div>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-mevki="O">
+          <article class="card oyuncu h-100">
+            <img src="img/matteoguendouzidetail_2027.png" class="card-img-top" alt="Mattéo Guendouzi, Fenerbahçe orta saha oyuncusu" loading="lazy">
+            <div class="card-body d-flex flex-column p-2 p-md-3">
+              <div class="no">6</div>
+              <h3 class="h4 card-title">Mattéo Guendouzi</h3>
+              <p class="card-text small mb-2">Orta saha</p>
+              <button class="btn btn-sari btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#oyuncuModal" data-ad="Mattéo Guendouzi" data-bilgi="Orta saha · Forma numarası 6" data-resim="img/matteoguendouzidetail_2027.png">Detay gör</button>
+            </div>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-mevki="O">
+          <article class="card oyuncu h-100">
+            <img src="img/ismaildetail_1.png" class="card-img-top" alt="İsmail Yüksek, Fenerbahçe orta saha oyuncusu" loading="lazy">
+            <div class="card-body d-flex flex-column p-2 p-md-3">
+              <div class="no">5</div>
+              <h3 class="h4 card-title">İsmail Yüksek</h3>
+              <p class="card-text small mb-2">Orta saha</p>
+              <button class="btn btn-sari btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#oyuncuModal" data-ad="İsmail Yüksek" data-bilgi="Orta saha · Forma numarası 5" data-resim="img/ismaildetail_1.png">Detay gör</button>
+            </div>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-mevki="O">
+          <article class="card oyuncu h-100">
+            <img src="img/bartugelmazdetail_2027.png" class="card-img-top" alt="Bartuğ Elmaz, Fenerbahçe orta saha oyuncusu" loading="lazy">
+            <div class="card-body d-flex flex-column p-2 p-md-3">
+              <div class="no">28</div>
+              <h3 class="h4 card-title">Bartuğ Elmaz</h3>
+              <p class="card-text small mb-2">Orta saha</p>
+              <button class="btn btn-sari btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#oyuncuModal" data-ad="Bartuğ Elmaz" data-bilgi="Orta saha · Forma numarası 28" data-resim="img/bartugelmazdetail_2027.png">Detay gör</button>
+            </div>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-mevki="O">
+          <article class="card oyuncu h-100">
+            <img src="img/asensiodetail_1.png" class="card-img-top" alt="Marco Asensio, Fenerbahçe orta saha oyuncusu" loading="lazy">
+            <div class="card-body d-flex flex-column p-2 p-md-3">
+              <div class="no">10</div>
+              <h3 class="h4 card-title">Marco Asensio</h3>
+              <p class="card-text small mb-2">Orta saha</p>
+              <button class="btn btn-sari btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#oyuncuModal" data-ad="Marco Asensio" data-bilgi="Orta saha · Forma numarası 10" data-resim="img/asensiodetail_1.png">Detay gör</button>
+            </div>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-mevki="O">
+          <article class="card oyuncu h-100">
+            <img src="img/cagribaltaimaj27.png" class="card-img-top" alt="Çağrı Balta, Fenerbahçe orta saha oyuncusu" loading="lazy">
+            <div class="card-body d-flex flex-column p-2 p-md-3">
+              <div class="no">99</div>
+              <h3 class="h4 card-title">Çağrı Balta</h3>
+              <p class="card-text small mb-2">Orta saha</p>
+              <button class="btn btn-sari btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#oyuncuModal" data-ad="Çağrı Balta" data-bilgi="Orta saha · Forma numarası 99" data-resim="img/cagribaltaimaj27.png">Detay gör</button>
+            </div>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-mevki="O">
+          <article class="card oyuncu h-100">
+            <img src="img/alaettinekiciimaj27.png" class="card-img-top" alt="Alaettin Ekici, Fenerbahçe orta saha oyuncusu" loading="lazy">
+            <div class="card-body d-flex flex-column p-2 p-md-3">
+              <div class="no">54</div>
+              <h3 class="h4 card-title">Alaettin Ekici</h3>
+              <p class="card-text small mb-2">Orta saha</p>
+              <button class="btn btn-sari btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#oyuncuModal" data-ad="Alaettin Ekici" data-bilgi="Orta saha · Forma numarası 54" data-resim="img/alaettinekiciimaj27.png">Detay gör</button>
+            </div>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-mevki="F">
+          <article class="card oyuncu h-100">
+            <img src="img/romelulukakudetail_2027.png" class="card-img-top" alt="Romelu Lukaku, Fenerbahçe forvet oyuncusu" loading="lazy">
+            <div class="card-body d-flex flex-column p-2 p-md-3">
+              <div class="no">9</div>
+              <h3 class="h4 card-title">Romelu Lukaku</h3>
+              <p class="card-text small mb-2">Forvet</p>
+              <button class="btn btn-sari btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#oyuncuModal" data-ad="Romelu Lukaku" data-bilgi="Forvet · Forma numarası 9" data-resim="img/romelulukakudetail_2027.png">Detay gör</button>
+            </div>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-mevki="F">
+          <article class="card oyuncu h-100">
+            <img src="img/vedatmuriqidetail_2027.png" class="card-img-top" alt="Vedat Muriqi, Fenerbahçe forvet oyuncusu" loading="lazy">
+            <div class="card-body d-flex flex-column p-2 p-md-3">
+              <div class="no">19</div>
+              <h3 class="h4 card-title">Vedat Muriqi</h3>
+              <p class="card-text small mb-2">Forvet <span class="badge text-bg-warning">Yeni</span></p>
+              <button class="btn btn-sari btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#oyuncuModal" data-ad="Vedat Muriqi" data-bilgi="Forvet · Forma numarası 19" data-resim="img/vedatmuriqidetail_2027.png">Detay gör</button>
+            </div>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-mevki="F">
+          <article class="card oyuncu h-100">
+            <img src="img/masongreenwooddetail_2027.png" class="card-img-top" alt="Mason Greenwood, Fenerbahçe forvet oyuncusu" loading="lazy">
+            <div class="card-body d-flex flex-column p-2 p-md-3">
+              <div class="no">11</div>
+              <h3 class="h4 card-title">Mason Greenwood</h3>
+              <p class="card-text small mb-2">Forvet <span class="badge text-bg-warning">Yeni</span></p>
+              <button class="btn btn-sari btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#oyuncuModal" data-ad="Mason Greenwood" data-bilgi="Forvet · Forma numarası 11" data-resim="img/masongreenwooddetail_2027.png">Detay gör</button>
+            </div>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-mevki="F">
+          <article class="card oyuncu h-100">
+            <img src="img/keremdetail_2.png" class="card-img-top" alt="Kerem Aktürkoğlu, Fenerbahçe forvet oyuncusu" loading="lazy">
+            <div class="card-body d-flex flex-column p-2 p-md-3">
+              <div class="no">7</div>
+              <h3 class="h4 card-title">Kerem Aktürkoğlu</h3>
+              <p class="card-text small mb-2">Forvet</p>
+              <button class="btn btn-sari btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#oyuncuModal" data-ad="Kerem Aktürkoğlu" data-bilgi="Forvet · Forma numarası 7" data-resim="img/keremdetail_2.png">Detay gör</button>
+            </div>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-mevki="F">
+          <article class="card oyuncu h-100">
+            <img src="img/dorgelesnenedetail_2027.png" class="card-img-top" alt="Dorgeles Nene, Fenerbahçe forvet oyuncusu" loading="lazy">
+            <div class="card-body d-flex flex-column p-2 p-md-3">
+              <div class="no">45</div>
+              <h3 class="h4 card-title">Dorgeles Nene</h3>
+              <p class="card-text small mb-2">Forvet</p>
+              <button class="btn btn-sari btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#oyuncuModal" data-ad="Dorgeles Nene" data-bilgi="Forvet · Forma numarası 45" data-resim="img/dorgelesnenedetail_2027.png">Detay gör</button>
+            </div>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-mevki="F">
+          <article class="card oyuncu h-100">
+            <img src="img/irfancanahvecidetail_2027.png" class="card-img-top" alt="İrfan Can Kahveci, Fenerbahçe forvet oyuncusu" loading="lazy">
+            <div class="card-body d-flex flex-column p-2 p-md-3">
+              <div class="no">17</div>
+              <h3 class="h4 card-title">İrfan Can Kahveci</h3>
+              <p class="card-text small mb-2">Forvet</p>
+              <button class="btn btn-sari btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#oyuncuModal" data-ad="İrfan Can Kahveci" data-bilgi="Forvet · Forma numarası 17" data-resim="img/irfancanahvecidetail_2027.png">Detay gör</button>
+            </div>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3" data-mevki="F">
+          <article class="card oyuncu h-100">
+            <img src="img/oguzaydindetail_2027.png" class="card-img-top" alt="Oğuz Aydın, Fenerbahçe forvet oyuncusu" loading="lazy">
+            <div class="card-body d-flex flex-column p-2 p-md-3">
+              <div class="no">70</div>
+              <h3 class="h4 card-title">Oğuz Aydın</h3>
+              <p class="card-text small mb-2">Forvet</p>
+              <button class="btn btn-sari btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#oyuncuModal" data-ad="Oğuz Aydın" data-bilgi="Forvet · Forma numarası 70" data-resim="img/oguzaydindetail_2027.png">Detay gör</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- TARİH: zaman çizelgesi ve arma -->
+    <section id="tarih" class="bg-light py-5">
+      <div class="container">
+        <h2 class="display-4">Tarihimiz</h2>
+        <p class="col-lg-8 mb-4">Bir kulübün tarihi yalnızca tarihlerden ve kupalardan oluşmaz; onu yaşatan sporcular, yöneticiler ve taraftarlar da bu hikâyenin içindedir.</p>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3">
+            <div class="border-top border-4 border-warning pt-2 h-100">
+              <div class="no yil">1907</div>
+              <p>Kulüp, Kadıköy Moda'da Beşbıyık Sokağı 3 numaranın zemin katında kuruldu. İlk başkan Nurizade Ziya Songülen oldu.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="border-top border-4 border-warning pt-2 h-100">
+              <div class="no yil">1910</div>
+              <p>Sol açık Topuz Hikmet bugünkü armayı tasarladı. Renkler sarı-beyazdan sarı-laciverte geçmişti.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="border-top border-4 border-warning pt-2 h-100">
+              <div class="no yil">1934</div>
+              <p>Şükrü Saracoğlu başkan oldu ve 1950'ye kadar görevde kalarak en uzun süre başkanlık yapan isim oldu.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="border-top border-4 border-warning pt-2 h-100">
+              <div class="no yil">2026</div>
+              <p>Aziz Yıldırım yeniden başkan seçildi, takımın başına İsmail Kartal geldi.</p>
+            </div>
+          </div>
+        </div>
+        <div class="row g-4 mt-4 align-items-center">
+          <div class="col-md-4 text-center"><img src="img/logo.png" class="img-fluid" style="max-width:220px" alt="Fenerbahçe Spor Kulübü arması"></div>
+          <div class="col-md-8">
+            <h3>Armanın anlamı</h3>
+            <ul class="list-group">
+              <li class="list-group-item"><strong>Beyaz:</strong> temizlik ve açık yüreklilik</li>
+              <li class="list-group-item"><strong>Kırmızı:</strong> kulübe sevgi ve bağlılık, Türk bayrağı</li>
+              <li class="list-group-item"><strong>Sarı:</strong> kulübe duyulan hayranlık ve gıpta</li>
+              <li class="list-group-item"><strong>Lacivert:</strong> asalet</li>
+              <li class="list-group-item"><strong>Yeşil meşe yaprağı:</strong> güç ve başarının şart olduğu</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- STADYUM: görsel slaytı (carousel) -->
+    <section id="stadyum" class="lac py-5">
+      <div class="container belir">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-7">
+            <div id="stadSlayt" class="carousel slide carousel-fade" data-bs-ride="carousel">
+              <div class=carousel-inner>
+                <div class="carousel-item active"><img src="img/stadyum-1.png" class="d-block w-100 foto" alt="Stadın içinden tribünler ve çim saha" loading="lazy"></div>
+                <div class="carousel-item"><img src="img/stadyum-2.png" class="d-block w-100 foto" alt="Boş tribünlerin köşeden görünümü" loading="lazy"></div>
+                <div class="carousel-item"><img src="img/stadyum-3.png" class="d-block w-100 foto" alt="Kadıköy ve stadın havadan görünümü" loading="lazy"></div>
+              </div><button class="carousel-control-prev" type="button" data-bs-target="#stadSlayt" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span><span class="visually-hidden">Önceki</span></button><button class="carousel-control-next" type="button" data-bs-target="#stadSlayt" data-bs-slide="next"><span class="carousel-control-next-icon"></span><span class="visually-hidden">Sonraki</span></button>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <h2 class="display-4">Kadıköy’ün kalbi</h2>
+            <p>Şükrü Saracoğlu Spor Kompleksi yalnızca maçların oynandığı bir alan değil; anıların, heyecanın ve ortak bir tutkunun buluştuğu yerdir.</p>
+            <h3>Maç günü</h3>
+            <p>Kadıköy’de heyecan erken başlar. Taraftarlar forma ve atkılarıyla bir araya gelir, ilk düdükle bütün tribün aynı hedef için ses verir.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BAŞARILAR: eşit yükseklikte 3 kart -->
+    <section id="basarilar" class="container py-5 belir">
+      <h2 class="display-4 mb-4">Mücadeleyle yazılan başarılar</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 kart"><img src="img/kupa-1.png" class="card-img-top foto" alt="Futbolcular konfetiler altında kupa kaldırıyor" loading="lazy">
+            <div class="card-body">
+              <h3 class="card-title">Kupa sevinci</h3>
+              <p class="card-text">Her kupa, kulüp tarihinin ayrı bir sayfasını oluşturur.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 kart"><img src="img/kupa-2.png" class="card-img-top foto" alt="Takım kupa töreninde podyumda" loading="lazy">
+            <div class="card-body">
+              <h3 class="card-title">Çok branşlı kulüp</h3>
+              <p class="card-text">Futbolun yanında basketbol, voleybol ve diğer branşlar da başarı geleneğine katkı sağlar.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 kart"><img src="img/kupa-3.png" class="card-img-top foto" alt="Oyuncular kupayla birlikte kutlama yapıyor" loading="lazy">
+            <div class="card-body">
+              <h3 class="card-title">Takım ruhu</h3>
+              <p class="card-text">Başarı kadar dayanışma, emek ve pes etmemek de bu kültürün parçasıdır.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- TARAFTAR: sekmeler (tabs) -->
+    <section id="taraftar" class="bg-light py-5">
+      <div class="container belir">
+        <h2 class="display-4">Taraftar kültürü</h2>
+        <ul class="nav nav-pills mb-4" role="tablist">
+          <li class="nav-item" role="presentation"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#tutku" type="button" role="tab">Tutku</button></li>
+          <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#omuz" type="button" role="tab">Omuz omuza</button></li>
+          <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#deger" type="button" role="tab">Değerler</button></li>
+        </ul>
+        <div class="tab-content">
+          <div class="tab-pane fade show active" id="tutku" role="tabpanel">
+            <div class="row g-4 align-items-center">
+              <div class="col-lg-7"><img src="img/taraftar-1.png" class="w-100 foto rounded" alt="Kalabalık tribün ve sarı-lacivert pankart" loading="lazy"></div>
+              <div class="col-lg-5">
+                <h3>Sarı-lacivert bir tutku</h3>
+                <p>Taraftarlık maç günleriyle sınırlı olmayan güçlü bir aidiyettir; iyi günde de zor günde de destek vermektir.</p>
+              </div>
+            </div>
+          </div>
+          <div class="tab-pane fade" id="omuz" role="tabpanel">
+            <div class="row g-4 align-items-center">
+              <div class="col-lg-7"><img src="img/taraftar-2.png" class="w-100 foto rounded" alt="Tezahürat yapan taraftarlar" loading="lazy"></div>
+              <div class="col-lg-5">
+                <h3>Omuz omuza</h3>
+                <p>Birlikte söylenen marşlar, paylaşılan sevinçler ve unutulmayan maç anıları bu kültürü oluşturur.</p>
+              </div>
+            </div>
+          </div>
+          <div class="tab-pane fade" id="deger" role="tabpanel">
+            <div class="row g-4 align-items-center">
+              <div class="col-lg-7"><img src="img/taraftar-3.png" class="w-100 foto rounded" alt="Tribünde açılan dev koreografi" loading="lazy"></div>
+              <div class="col-lg-5">
+                <h3>Sahada ve hayatta</h3>
+                <p>Mücadele, dayanışma, saygı ve disiplin. Rakibe saygı da spor kültürünün önemli bir parçasıdır.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- SIK SORULANLAR: accordion -->
+    <section id="sss" class="container py-5">
+      <h2 class="display-4">Sık sorulanlar</h2>
+      <div class="accordion" id="acc">
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#s0">Kulübün kurucuları kimler?</button></h3>
+          <div id="s0" class="accordion-collapse collapse" data-bs-parent="#acc">
+            <div class="accordion-body">Nurizade Ziya Songülen, Ayetullah Bey, Necip Okaner, Enver Yetiker ve “Hintli” lakaplı Asaf Beşpınar.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#s1">Şükrü Saracoğlu kimdir?</button></h3>
+          <div id="s1" class="accordion-collapse collapse" data-bs-parent="#acc">
+            <div class="accordion-body">1887'de Ödemiş'te doğdu. Öğretmenlik, Millî Eğitim Bakanlığı ve Başbakanlık yaptı. 1934–1950 arasında kulüp başkanıydı; 27 Aralık 1953'te İstanbul'da hayatını kaybetti. Stadyum onun adını taşır.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#s2">Kulübün resmî renkleri neler?</button></h3>
+          <div id="s2" class="accordion-collapse collapse" data-bs-parent="#acc">
+            <div class="accordion-body">Sarı (#FFED00) ve lacivert (#002D72).</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#s3">Fenerbahçe sadece futbolda mı faaliyet gösterir?</button></h3>
+          <div id="s3" class="accordion-collapse collapse" data-bs-parent="#acc">
+            <div class="accordion-body">Hayır, birçok branşta faaliyet gösteren bir spor kulübüdür.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- İLETİŞİM: form ve doğrulama -->
+    <section id="iletisim" class="lac py-5">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-7">
+            <h2 class="display-4">Taraftar kaydı</h2>
+            <p>Bu bir ödev sitesidir; form bilgileri hiçbir yere gönderilmez.</p>
+            <div id="basari" class="alert alert-success d-none" role="alert">Kaydın alındı (örnek). Hoş geldin!</div>
+            <form id="form" novalidate class="row g-3">
+              <div class="col-md-6"><label class="form-label" for="ad">Ad soyad</label><input class="form-control" id="ad" required>
+                <div class="invalid-feedback">Adını yaz.</div>
+              </div>
+              <div class="col-md-6"><label class="form-label" for="eposta">E-posta</label><input type="email" class="form-control" id="eposta" required>
+                <div class="invalid-feedback">Geçerli bir e-posta yaz.</div>
+              </div>
+              <div class="col-12"><label class="form-label" for="tribun">Favori mevki</label><select class="form-select" id="tribun" required>
+                  <option value="">Seç</option>
+                  <option>Kaleci</option>
+                  <option>Defans</option>
+                  <option>Orta saha</option>
+                  <option>Forvet</option>
+                </select>
+                <div class="invalid-feedback">Bir mevki seç.</div>
+              </div>
+              <div class="col-12">
+                <div class="form-check"><input class="form-check-input" type="checkbox" id="onay" required><label class="form-check-label" for="onay">Bunun örnek bir form olduğunu anladım</label>
+                  <div class="invalid-feedback">Devam etmek için işaretle.</div>
+                </div>
+              </div>
+              <div class="col-12"><button class="btn btn-sari">Kaydol</button></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div class="cubuk"></div>
+  <!-- ALT BİLGİ -->
+  <footer class="lac py-4 small">
+    <div class="container d-flex flex-wrap justify-content-between gap-2">
+      <span class="w-100">1907’den bugüne uzanan sarı-lacivert hikâye.</span><span>© 2026 Ödev projesi, resmî kulüp sitesi değildir.</span>
+      <span>Şükrü Saracoğlu Spor Kompleksi, Kadıköy</span>
+      <span><a class="link-light" href="#kadro">Kadro</a> | <a class="link-light" href="#giris">Başa dön</a></span>
+    </div>
+  </footer>
+  <!-- OYUNCU PENCERESİ (modal): içini main.js doldurur -->
+  <div class="modal fade" id="oyuncuModal" tabindex="-1" aria-labelledby="mAd" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-sm">
+      <div class="modal-content lac">
+        <div class="modal-header">
+          <h2 class="modal-title h3" id="mAd"></h2><button class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Kapat"></button>
+        </div>
+        <div class="modal-body text-center"><img id="mResim" src="img/logo.png" alt="Oyuncu fotoğrafı" class="img-fluid">
+          <p id="mBilgi" class="mt-2 mb-0"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
